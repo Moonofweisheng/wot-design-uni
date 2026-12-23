@@ -1,5 +1,9 @@
 # Quick Start
 
+::: warning Wot UI v1 has reached end of maintenance
+The following instructions are for maintaining historical projects only. For new projects, choose Wot UI v2 (uni-app) or Wot UI X (uni-app x Vapor). See the [end of maintenance notice](/en-US/guide/end-of-maintenance), [v1 to v2 migration guide](https://wot-ui.cn/en-US/guide/migration-v2.html) and [Wot UI X migration guide](https://wot-ui.cn/en-US/x/guide/migration.html).
+:::
+
 This section introduces how to install, configure, and use `Wot UI` in your `uni-app` project.
 
 ## Before Using

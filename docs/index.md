@@ -1,32 +1,29 @@
 ---
 layout: home
 
-title: Wot UI
-titleTemplate: 一个基于Vue3+TS开发的 AI 友好型 uni-app 组件库，提供 80+ 高质量组件，支持暗黑模式、国际化和自定义主题。
+title: Wot UI v1（历史文档）
+titleTemplate: 已停止维护，请迁移至 Wot UI v2 或 Wot UI X
 
 hero:
-  name: Wot UI
-  text: "高颜值、轻量化的\nuni-app 组件库"
-  tagline: 基于Vue3+TS开发，AI友好度 Max，提供 80+ 高质量组件，支持暗黑模式、国际化和自定义主题。
+  name: Wot UI v1
+  text: "已停止维护"
+  tagline: 历史文档仍可查阅。新项目请使用 Wot UI v2（uni-app）或 Wot UI X（uni-app x 蒸汽模式）。
   image:
     src: /logo.png
     alt: Wot Design
   actions:
     - theme: brand
-      text: 起步 🚀
+      text: 迁移到 Wot UI v2
+      link: https://wot-ui.cn/guide/migration-v2.html
+    - theme: brand
+      text: 迁移到 Wot UI X
+      link: https://wot-ui.cn/x/guide/migration.html
+    - theme: alt
+      text: 停止维护公告
+      link: /guide/end-of-maintenance
+    - theme: alt
+      text: v1 历史文档
       link: /guide/introduction
-    - theme: alt
-      text: 常见问题
-      link: /guide/common-problems
-    - theme: alt
-      text: 组件列表
-      link: /component/button
-    - theme: brand
-      text: 🤖 AI 编程
-      link: /guide/ai
-    - theme: brand
-      text: 🐟 关于作者
-      link: "https://blog.wot-ui.cn/about"
 
 features:
   - icon: 🎯

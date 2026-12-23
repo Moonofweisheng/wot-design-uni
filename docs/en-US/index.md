@@ -1,35 +1,29 @@
 ---
 layout: home
 
-title: Wot UI
-titleTemplate: A uni-app component library based on Vue3+TS, providing 80+ high-quality components, supporting dark mode, internationalization, and custom themes.
+title: Wot UI v1 (Historical Documentation)
+titleTemplate: No longer maintained. Migrate to Wot UI v2 or Wot UI X.
 
 hero:
-  name: Wot UI
-  text: A Beautiful and Lightweight uni-app Component Library
-  tagline: Built with Vue3+TS, providing 80+ high-quality components, supporting dark mode, internationalization, and custom themes.
+  name: Wot UI v1
+  text: End of Maintenance
+  tagline: Historical documentation remains available. For new projects, choose Wot UI v2 (uni-app) or Wot UI X (uni-app x Vapor).
   image:
     src: /logo.png
     alt: Wot Design
   actions:
     - theme: brand
-      text: Get Started 🚀
+      text: Migrate to Wot UI v2
+      link: https://wot-ui.cn/en-US/guide/migration-v2.html
+    - theme: brand
+      text: Migrate to Wot UI X
+      link: https://wot-ui.cn/en-US/x/guide/migration.html
+    - theme: alt
+      text: End of Maintenance Notice
+      link: /en-US/guide/end-of-maintenance
+    - theme: alt
+      text: Historical v1 Docs
       link: /en-US/guide/introduction
-    - theme: alt
-      text: Common Problems
-      link: /en-US/guide/common-problems
-    - theme: alt
-      text: Components
-      link: /en-US/component/button
-    - theme: brand
-      text: 🤖 AI Programming
-      link: /en-US/guide/ai
-    - theme: brand
-      text: ✨Starter
-      link: "https://starter.wot-ui.cn/"
-    - theme: brand
-      text: 🐟 About Author
-      link: "https://blog.wot-ui.cn/about"
 
 features:
   - icon: 🎯

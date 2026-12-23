@@ -22,7 +22,7 @@ import HomeStar from './components/HomeStar.vue'
 import ExternalLink from './components/ExternalLink.vue'
 import WwAds from './components/WwAds.vue'
 import SpecialSponsor from './components/SpecialSponsor.vue'
-import Banner from './components/Banner.vue'
+import V1MaintenanceBanner from './components/V1MaintenanceBanner.vue'
 import ElementPlus, { ElMessageBox } from 'element-plus'
 import 'element-plus/dist/index.css'
 import 'element-plus/theme-chalk/dark/css-vars.css'
@@ -39,7 +39,7 @@ export default {
   ...Theme,
   Layout() {
     return h(Theme.Layout, null, {
-      'layout-top': () => h(Banner),
+      'layout-top': () => h(V1MaintenanceBanner),
       // 'home-hero-info-after':()=>h(HomeStar),
       'home-hero-after': () => h(SpecialSponsor),
       'home-features-after': () => [h(HomeFriendly), h(HomeCases)],

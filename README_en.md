@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **Wot UI v1 has reached end of maintenance**
+>
+> `wot-design-uni` will no longer receive features, bug fixes or compatibility updates. Existing published versions remain available; for new projects, choose:
+>
+> - **uni-app**: Wot UI v2 (`@wot-ui/ui`) · [Documentation](https://wot-ui.cn/en-US/) · [Migration guide](https://wot-ui.cn/en-US/guide/migration-v2.html)
+> - **uni-app x Vapor**: Wot UI X (`@wot-ui/x`) · [Documentation](https://wot-ui.cn/en-US/x/guide/introduction.html) · [Migration guide](https://wot-ui.cn/en-US/x/guide/migration.html)
+>
+> [Full announcement](https://github.com/Moonofweisheng/wot-design-uni/issues/1500) · [New GitHub repository](https://github.com/wot-ui/wot-ui)
+
 <p align="center">
     <img alt="logo" src="https://v1.wot-ui.cn/logo.png" width="200">
 </p>
@@ -43,7 +53,7 @@
 </p>
 
 <p align="center">
-  🚀 <a href="https://v1.wot-ui.cn">Documentation (Recommended)</a>&nbsp;
+  🚀 <a href="https://v1.wot-ui.cn">v1 historical documentation</a>&nbsp;
 </p>
 
 ## ✨ Features
@@ -67,7 +77,7 @@ Scan the QR code to view the demo. Note: Due to WeChat review restrictions, the 
 <img src="https://v1.wot-ui.cn/android.png" width="200" height="200" />
 </p>
 
-## Quick Start
+## Historical v1 Quick Start
 
 For detailed instructions, see [Quick Start](https://v1.wot-ui.cn/guide/quick-use.html).
 
@@ -82,7 +92,7 @@ For detailed instructions, see [Quick Start](https://v1.wot-ui.cn/guide/quick-us
 
 Check out some excellent [examples](https://v1.wot-ui.cn/guide/cases.html) here!
 
-We welcome contributions of excellent demos and cases. Feel free to submit your case in this [issue](https://github.com/Moonofweisheng/wot-design-uni/issues/16).
+For v2 / X showcases, please submit your case to the [new repository](https://github.com/wot-ui/wot-ui/issues/222).
 
 ## Ecosystem
 
@@ -104,7 +114,7 @@ We welcome contributions of excellent demos and cases. Feel free to submit your 
 
 Please read our [Contributing Guide](./.github/CONTRIBUTING.md) before making changes to the code.
 
-If you encounter any issues, please feel free to submit an [Issue](https://github.com/Moonofweisheng/wot-design-uni/issues). We also welcome your [Pull Requests](https://github.com/Moonofweisheng/wot-design-uni/pulls).
+v1 is no longer maintained. Please report issues and contribute to maintained editions via [Issues](https://github.com/wot-ui/wot-ui/issues) and [Pull Requests](https://github.com/wot-ui/wot-ui/pulls) in the new repository.
 
 ## Contributors
 

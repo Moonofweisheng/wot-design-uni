@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **Wot UI v1 已停止维护**
+>
+> `wot-design-uni` 不再提供新功能、缺陷修复及兼容性更新。已有项目可以继续使用历史版本，新项目请选择：
+>
+> - **uni-app**：Wot UI v2（`@wot-ui/ui`） · [官方文档](https://wot-ui.cn/) · [迁移指南](https://wot-ui.cn/guide/migration-v2.html)
+> - **uni-app x 蒸汽模式**：Wot UI X（`@wot-ui/x`） · [官方文档](https://wot-ui.cn/x/guide/introduction.html) · [迁移指南](https://wot-ui.cn/x/guide/migration.html)
+>
+> [完整公告](https://github.com/Moonofweisheng/wot-design-uni/issues/1500) · [新 GitHub 仓库](https://github.com/wot-ui/wot-ui)
+
 <p align="center">
     <img alt="logo" src="https://v1.wot-ui.cn/logo.png" width="200">
 </p>
@@ -43,7 +53,7 @@
 </p>
 
 <p align="center">
-  🚀 <a href="https://v1.wot-ui.cn">文档网站 (推荐)</a>&nbsp;
+  🚀 <a href="https://v1.wot-ui.cn">v1 历史文档</a>&nbsp;
   ✈️ <a href="https://wot-design-uni.pages.dev/">文档网站（cloudflare）</a>&nbsp;
   🔥 <a href="https://wot-design-uni.netlify.app/">文档网站 (Netlify)</a>
 </p>
@@ -70,7 +80,7 @@
 
 </p>
 
-## 快速上手
+## v1 历史用法
 
 详细说明见 [快速上手](https://v1.wot-ui.cn/guide/quick-use.html)。
 
@@ -85,7 +95,7 @@
 
 [这里](https://v1.wot-ui.cn/guide/cases.html)我们收集了一些优秀的案例，欢迎大家体验！
 
-我们也非常欢迎大家一起贡献优秀的 Demo 与案例，欢迎在此 [issue](https://github.com/Moonofweisheng/wot-design-uni/issues/16) 提交案例。
+欢迎在[新仓库的案例征集](https://github.com/wot-ui/wot-ui/issues/222)提交 v2 / X 的最新案例。
 
 ## 周边生态
 
@@ -107,7 +117,7 @@
 
 修改代码请阅读我们的 [贡献指南](./.github/CONTRIBUTING.md)。
 
-使用过程中发现任何问题都可以提 [Issue](https://github.com/Moonofweisheng/wot-design-uni/issues) 给我们，当然，我们也非常欢迎你给我们发 [PR](https://github.com/Moonofweisheng/wot-design-uni/pulls)。
+v1 已停止维护，后续版本的问题反馈和贡献请前往[新仓库的 Issues](https://github.com/wot-ui/wot-ui/issues)和 [Pull Requests](https://github.com/wot-ui/wot-ui/pulls)。
 
 ## 贡献者们
 

@@ -1,5 +1,9 @@
 # 快速上手
 
+::: warning Wot UI v1 已停止维护
+以下内容仅供需要维护历史项目的开发者参考。新项目请选择 Wot UI v2（uni-app）或 Wot UI X（uni-app x 蒸汽模式）。请查看[停止维护公告](/guide/end-of-maintenance)、[v1 → v2 迁移指南](https://wot-ui.cn/guide/migration-v2.html)与 [Wot UI X 迁移指南](https://wot-ui.cn/x/guide/migration.html)。
+:::
+
 本节介绍如何在 `uni-app` 项目中安装、配置并使用 `Wot UI`。
 
 ## 使用之前
